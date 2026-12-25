@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>{{ partial "site-head.html" . }}</head>
+<body>
+  {{ partial "site-header.html" . }}
+  <main id="main" class="policy frame">
+    <h1>{{ .Title }}</h1>
+    <article lang="en">
+      {{/* Keep the existing store URL and the new page on one policy text. */}}
+      {{ $policy := index (split (readFile "static/privacy_policy.html") "<body>") 1 }}
+      {{ index (split $policy "</body>") 0 | safeHTML }}
+    </article>
+    <a class="text-link" href="mailto:hu9678@gmail.com">hu9678@gmail.com</a>
+  </main>
+  {{ partial "site-footer.html" . }}
+</body>
+</html>

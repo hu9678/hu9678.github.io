@@ -1,0 +1,2 @@
+{{- $source := resources.Get (printf "icons/%s.png" .) -}}
+{{- return ($source.Resize "160x160").RelPermalink -}}

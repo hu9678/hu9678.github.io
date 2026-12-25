@@ -293,3 +293,25 @@ h1.intro-appear { animation-delay: 80ms; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.brand img { border-radius: 23%; }
+.policy { max-width: 740px; padding-block: clamp(48px, 8vw, 96px); overflow-wrap: anywhere; }
+.policy article { margin-block: 32px; line-height: 1.85; }
+.policy article p { margin-block: 1em; }
+.policy article a { color: var(--accent); text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #181b22;
+    --ink: #f4f5fa;
+    --muted: #b8bdc9;
+    --line: #383e4b;
+    --accent: #9cb7ff;
+    --accent-soft: #253456;
+  }
+  .hero-visual { background-color: #212932; background-image: linear-gradient(#2a3541 1px, transparent 1px), linear-gradient(90deg, #2a3541 1px, transparent 1px); }
+  .preview-heading, .download-section, .support-home-band { background: var(--accent-soft); }
+  .preview-heading, figcaption, .download-actions > p:first-child, .download-actions .platform-note,
+  .support-home-inner > p { color: var(--muted); }
+  .skip-link, ::selection { color: var(--paper); }
+}

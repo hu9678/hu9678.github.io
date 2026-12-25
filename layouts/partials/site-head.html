@@ -11,6 +11,6 @@
 <meta property="og:image" content="{{ "images/ss.png" | absURL }}">
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="{{ .Permalink }}">
-<link rel="icon" href="{{ "images/brand-mark.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ partial "app-icon.html" "slrclub" }}" type="image/png">
 {{- $style := resources.Get "css/landing.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
