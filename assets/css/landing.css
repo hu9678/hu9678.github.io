@@ -181,10 +181,10 @@ h1.intro-appear { animation-delay: 80ms; }
   .frame { width: calc(100% - 32px); }
   .brand { font-size: 19px; gap: 8px; }
   .brand img { width: 28px; height: 28px; }
-  .site-nav { gap: 16px; font-size: 11px; }
-  .site-nav > a:first-child { display: none; }
-  .site-nav .nav-download { padding-left: 16px; gap: 8px; }
-  .nav-download span { font-size: 16px; }
+  .header-inner { gap: 10px; flex-wrap: wrap; }
+  .site-nav { gap: 12px; font-size: 12px; }
+  .site-nav .nav-download { padding-left: 12px; gap: 0; }
+  .nav-download span { display: none; }
   .hero-inner { grid-template-columns: 1fr; }
   .hero-copy { padding: 40px 22px 30px; }
   .eyebrow { font-size: 11px; }

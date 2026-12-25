@@ -8,13 +8,13 @@
   </header>
   <main class="wrap directory">
     <h1>일상을 조금 더 편리하게<span>.</span></h1>
-    <div class="products">
+    <div class="products" id="features">
       {{ $apps := slice
         (dict "id" "slrclub" "name" "따르륵" "intro" "자주 찾는 커뮤니티 게시판을 한곳에서." "screen" ("images/ss.png" | relURL))
         (dict "id" "parking" "name" "주차현황" "intro" "화성시 공영주차장의 남은 자리를 한눈에." "screen" ((resources.Get "screens/parking-iphone-details.png").Resize "660x").RelPermalink)
       }}
       {{ range $apps }}
-        <a class="product {{ .id }}" href="{{ printf "%s/" .id | relURL }}">
+        <a class="product {{ .id }}"{{ if eq .id "slrclub" }} id="download"{{ end }} href="{{ printf "%s/" .id | relURL }}">
           <img class="icon" src="{{ partial "app-icon.html" .id }}" width="64" height="64" alt="">
           <h2>{{ .name }}</h2>
           <p>{{ .intro }}</p>

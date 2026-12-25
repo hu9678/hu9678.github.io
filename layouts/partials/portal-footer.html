@@ -1,6 +1,6 @@
 <footer class="wrap">
   <a href="{{ site.Home.RelPermalink }}">© {{ now.Year }} CodeBlock</a>
-  {{ if .IsHome }}
+  {{ if ne .Section "parking" }}
     <a href="mailto:hu9678@gmail.com">hu9678@gmail.com</a>
   {{ else }}
     <nav aria-label="하단 메뉴">

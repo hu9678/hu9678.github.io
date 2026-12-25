@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head>{{ partial "portal-head.html" . }}</head>
+<body>
+  <main class="wrap reading">
+    <h1>페이지를 찾을 수 없습니다.</h1>
+    <p>주소를 확인하거나 아래에서 앱을 선택해 주세요.</p>
+    <nav aria-label="앱 소개">
+      <a href="{{ "slrclub/" | relURL }}">따르륵</a>
+      <a href="{{ "parking/" | relURL }}">주차현황</a>
+    </nav>
+  </main>
+  {{ partial "portal-footer.html" . }}
+</body>
+</html>
