@@ -1,0 +1,11 @@
+<footer class="wrap">
+  <a href="{{ site.Home.RelPermalink }}">© {{ now.Year }} CodeBlock</a>
+  {{ if .IsHome }}
+    <a href="mailto:hu9678@gmail.com">hu9678@gmail.com</a>
+  {{ else }}
+    <nav aria-label="하단 메뉴">
+      <a href="{{ "parking/support/" | relURL }}">고객 지원</a>
+      <a href="{{ "parking/privacy/" | relURL }}">개인정보처리방침</a>
+    </nav>
+  {{ end }}
+</footer>

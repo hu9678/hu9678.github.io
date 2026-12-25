@@ -1,13 +1,4 @@
 +++
-date = '2025-04-27T10:56:27+09:00'
-draft = false
-title = '따르륵 - 커뮤니티 모아보기'
+title = "CodeBlock — 따르륵과 주차현황"
+description = "여러 커뮤니티를 한곳에 모아 보는 따르륵과 화성시 공영주차장의 남은 자리를 알려주는 주차현황을 만나보세요."
 +++
-
-### 여러 커뮤니티를 한 곳에 모아서 보세요.
-
-![Screenshot](/images/ss.png)
-{{< store-badges >}}
-
-## 고객 지원
-[따르륵 고객 지원 페이지로 이동](/support.html)
