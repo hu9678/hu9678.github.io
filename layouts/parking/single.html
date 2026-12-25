@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko">
+<head>{{ partial "portal-head.html" . }}</head>
+<body>
+  {{ partial "parking-header.html" . }}
+  <main id="main" class="wrap reading">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </main>
+  {{ partial "portal-footer.html" . }}
+</body>
+</html>

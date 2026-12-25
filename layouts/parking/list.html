@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>{{ partial "portal-head.html" . }}</head>
+<body>
+  {{ partial "parking-header.html" . }}
+  <main id="main">
+    <section class="launch">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">화성시 공영주차장</p>
+          <h1>주차현황</h1>
+          <p class="lead">출발 전, 남은 자리부터 확인하세요.<br>자주 가는 주차장을 한눈에 비교할 수 있어요.</p>
+          <p class="release">iOS · Android 출시 예정</p>
+          <a class="go" href="#features">기능 살펴보기 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="preview">
+          <img class="device" src="{{ ((resources.Get "screens/parking-iphone-details.png").Resize "660x").RelPermalink }}" alt="동탄호수공원 지하 주차장의 남은 자리와 운영시간을 보여주는 예시 화면">
+        </figure>
+      </div>
+    </section>
+    <section id="features" class="wrap split feature">
+      <div>
+        <p class="kicker">즐겨찾기와 위젯</p>
+        <h2>늘 가는 곳은<br>홈 화면에서 바로.</h2>
+        <p>주차장 이름이나 주소로 검색하고 별표를 눌러 저장하세요. 위젯에서 한 곳만 보거나 여러 주차장의 남은 자리를 모아 볼 수 있어요.</p>
+      </div>
+      <figure class="widget">
+        <img loading="lazy" src="{{ ((resources.Get "screens/widget.png").Resize "780x").RelPermalink }}" alt="동탄호수공원과 병점역의 남은 자리를 비교하는 즐겨찾기 위젯">
+      </figure>
+    </section>
+    <section class="wrap split feature">
+      <div>
+        <p class="kicker">요일별 혼잡도</p>
+        <h2>언제 가면<br>덜 붐빌까요?</h2>
+        <p>최근 28일의 평균 주차율을 요일과 시간대별로 살펴보세요. 방문 시간을 정할 때 참고할 수 있어요.</p>
+        <a class="go" href="{{ "parking/support/" | relURL }}">자주 묻는 질문 <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="week">
+        <img loading="lazy" src="{{ ((resources.Get "screens/parking-iphone-weekly.png").Resize "700x").RelPermalink }}" alt="주차장의 요일별·시간대별 혼잡도를 나타내는 예시 표">
+      </figure>
+    </section>
+    <aside class="wrap notice">
+      <p>주차현황은 nullable이 만든 비공식 앱으로, 화성시를 대표하지 않으며 화성시와 제휴 관계가 없습니다.</p>
+      <p>화면의 수치는 예시입니다. 실제 주차 상황은 제공 정보와 다를 수 있습니다.</p>
+      <a href="https://smartparking.hscity.go.kr/realtimeparking">데이터 출처 · 화성시 통합주차포털 ↗</a>
+    </aside>
+  </main>
+  {{ partial "portal-footer.html" . }}
+</body>
+</html>
